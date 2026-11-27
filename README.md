@@ -163,7 +163,7 @@ v1.0.5 国庆版发布后，模组进入持续开发阶段(当前构建版本 1.
 
 - **开发框架**: Minecraft Forge
 - **Java 版本**: Java 8+
-- **源代码许可**: All rights reserved
+- **源代码许可**: MIT
 
 ---
 
