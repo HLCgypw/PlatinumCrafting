@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "III",
+    "IJI",
+    "III"
+  ],
+  "key": {
+    "I": {
+      "item": "platinum_crafting:platinum_ingot"
+    },
+    "J": {
+      "item": "minecraft:jukebox"
+    }
+  },
+  "result": {
+    "item": "platinum_crafting:platinum_record_loader",
+    "count": 1
+  }
+}

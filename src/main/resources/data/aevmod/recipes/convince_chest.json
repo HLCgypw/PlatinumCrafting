@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "aevmod:convince_chest"
+    }
+  ],
+  "result": {
+    "item": "platinum_crafting:convince_chest",
+    "count": 1
+  }
+}

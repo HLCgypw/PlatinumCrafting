@@ -12,11 +12,18 @@ apply plugin: 'net.minecraftforge.gradle'
 apply plugin: 'eclipse'
 apply plugin: 'maven-publish'
 
-version = '1.0.5'
+version = '1.0.5.2'
 group = 'com.hlpriver.platinum_crafting' // http://maven.apache.org/guides/mini/guide-naming-conventions.html
 archivesBaseName = 'Platinum Crafting'
 
 java.toolchain.languageVersion = JavaLanguageVersion.of(8) // Mojang ships Java 8 to end users, so your mod should target Java 8.
+
+// The sources and language files contain UTF-8 text (Chinese/Japanese/French),
+// so never let javac fall back to the platform default encoding (GBK on
+// Chinese Windows), which would corrupt string literals and comments.
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
 
 println('Java: ' + System.getProperty('java.version') + ' JVM: ' + System.getProperty('java.vm.version') + '(' + System.getProperty('java.vendor') + ') Arch: ' + System.getProperty('os.arch'))
 minecraft {
@@ -55,7 +62,7 @@ minecraft {
             property 'forge.logging.console.level', 'debug'
 
             mods {
-                aevmod {
+                platinum_crafting {
                     source sourceSets.main
                 }
             }
@@ -77,7 +84,7 @@ minecraft {
             property 'forge.logging.console.level', 'debug'
 
             mods {
-                aevmod {
+                platinum_crafting {
                     source sourceSets.main
                 }
             }
@@ -99,10 +106,10 @@ minecraft {
             property 'forge.logging.console.level', 'debug'
 
             // Specify the modid for data generation, where to output the resulting resource, and where to look for existing resources.
-            args '--mod', 'aevmod', '--all', '--output', file('src/generated/resources/'), '--existing', file('src/main/resources/')
+            args '--mod', 'platinum_crafting', '--all', '--output', file('src/generated/resources/'), '--existing', file('src/main/resources/')
 
             mods {
-                aevmod {
+                platinum_crafting {
                     source sourceSets.main
                 }
             }
@@ -143,12 +150,12 @@ dependencies {
 jar {
     manifest {
         attributes([
-            "Specification-Title": "aevmod",
-            "Specification-Vendor": "aevmodsareus",
+            "Specification-Title": "platinum_crafting",
+            "Specification-Vendor": "platinum_craftingsareus",
             "Specification-Version": "1", // We are version 1 of ourselves
             "Implementation-Title": project.name,
             "Implementation-Version": "${version}",
-            "Implementation-Vendor" :"aevmodsareus",
+            "Implementation-Vendor" :"platinum_craftingsareus",
             "Implementation-Timestamp": new Date().format("yyyy-MM-dd'T'HH:mm:ssZ")
         ])
     }

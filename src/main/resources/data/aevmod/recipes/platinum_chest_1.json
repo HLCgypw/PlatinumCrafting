@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "aevmod:platinum_chest_1"
+    }
+  ],
+  "result": {
+    "item": "platinum_crafting:platinum_chest_1",
+    "count": 1
+  }
+}

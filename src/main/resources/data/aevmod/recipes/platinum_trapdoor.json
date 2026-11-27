@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "aevmod:platinum_trapdoor"
+    }
+  ],
+  "result": {
+    "item": "platinum_crafting:platinum_trapdoor",
+    "count": 1
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "aevmod:platinum_ore"
+    }
+  ],
+  "result": {
+    "item": "platinum_crafting:platinum_ore",
+    "count": 1
+  }
+}

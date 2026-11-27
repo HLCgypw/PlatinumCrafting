@@ -1,9 +1,9 @@
 ﻿{
   "type": "minecraft:blasting",
   "ingredient": {
-    "item": ""
+    "item": "platinum_crafting:platinum_ore"
   },
   "result": "platinum_crafting:platinum_ingot",
-  "experience": 2.0,
-  "cookingtime": 800
+  "experience": 3.0,
+  "cookingtime": 400
 }

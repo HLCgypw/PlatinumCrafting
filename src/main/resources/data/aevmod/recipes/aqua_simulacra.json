@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "aevmod:aqua_simulacra"
+    }
+  ],
+  "result": {
+    "item": "platinum_crafting:aqua_simulacra",
+    "count": 1
+  }
+}

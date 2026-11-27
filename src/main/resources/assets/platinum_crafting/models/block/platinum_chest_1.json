@@ -1,6 +1,5 @@
-﻿{
-  "parent": "block/cube_all",
+{
   "textures": {
-    "all": "platinum_crafting:block/platinum_chest"
+    "particle": "platinum_crafting:block/platinum_chest"
   }
 }

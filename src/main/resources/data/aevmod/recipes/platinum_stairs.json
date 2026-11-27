@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "aevmod:platinum_stairs"
+    }
+  ],
+  "result": {
+    "item": "platinum_crafting:platinum_stairs",
+    "count": 1
+  }
+}

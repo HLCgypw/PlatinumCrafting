@@ -1,0 +1,21 @@
+{
+  "ambientocclusion": false,
+  "textures": {
+    "particle": "platinum_crafting:block/flag_china",
+    "flag": "platinum_crafting:block/flag_china"
+  },
+  "elements": [
+    {
+      "from": [7, 0, -16],
+      "to": [9, 30, 29],
+      "faces": {
+        "north": { "uv": [5.3594, 7.2344, 5.6094, 7.4844], "texture": "#flag" },
+        "east": { "uv": [0.25, 3.75, 5.875, 7.5], "texture": "#flag" },
+        "south": { "uv": [5.3594, 7.2344, 5.6094, 7.4844], "texture": "#flag" },
+        "west": { "uv": [0.25, 3.75, 5.875, 7.5], "texture": "#flag" },
+        "up": { "uv": [5.3594, 7.2344, 5.6094, 7.4844], "texture": "#flag" },
+        "down": { "uv": [5.3594, 7.2344, 5.6094, 7.4844], "texture": "#flag" }
+      }
+    }
+  ]
+}

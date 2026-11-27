@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "aevmod:platinum_pressure_plate"
+    }
+  ],
+  "result": {
+    "item": "platinum_crafting:platinum_pressure_plate",
+    "count": 1
+  }
+}

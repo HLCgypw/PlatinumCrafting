@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "platinum_crafting:block/flag_china"
+    },
+    "facing=east": {
+      "model": "platinum_crafting:block/flag_china",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "platinum_crafting:block/flag_china",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "platinum_crafting:block/flag_china",
+      "y": 270
+    }
+  }
+}

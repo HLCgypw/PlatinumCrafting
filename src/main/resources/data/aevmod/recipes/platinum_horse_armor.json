@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "aevmod:platinum_horse_armor"
+    }
+  ],
+  "result": {
+    "item": "platinum_crafting:platinum_horse_armor",
+    "count": 1
+  }
+}

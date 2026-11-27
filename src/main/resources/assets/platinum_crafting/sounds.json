@@ -1,8 +1,16 @@
-﻿{
+{
   "madear": {
     "sounds": [
       {
         "name": "platinum_crafting:madear",
+        "stream": true
+      }
+    ]
+  },
+  "yiyongjunjinxiqu": {
+    "sounds": [
+      {
+        "name": "platinum_crafting:yiyongjunjinxiqu",
         "stream": true
       }
     ]

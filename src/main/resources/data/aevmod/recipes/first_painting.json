@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "aevmod:first_painting"
+    }
+  ],
+  "result": {
+    "item": "platinum_crafting:first_painting",
+    "count": 1
+  }
+}

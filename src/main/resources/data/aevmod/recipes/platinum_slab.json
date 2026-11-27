@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "aevmod:platinum_slab"
+    }
+  ],
+  "result": {
+    "item": "platinum_crafting:platinum_slab",
+    "count": 1
+  }
+}

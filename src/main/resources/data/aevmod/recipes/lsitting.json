@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "aevmod:lsitting"
+    }
+  ],
+  "result": {
+    "item": "platinum_crafting:lsitting",
+    "count": 1
+  }
+}
